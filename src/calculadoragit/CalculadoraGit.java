@@ -19,9 +19,13 @@ public class CalculadoraGit {
         int num1 = 10;
         int num2 = 5;
         
-        int Resultado = num1 + num2;
+        int ResultadoSum = num1 + num2;
+        int ResultadoRes = num1 - num2;
+        int ResultadoMult = num1 * num2;
         
-        System.out.printf("La respuesta es: %d%n%n", Resultado);
+        System.out.printf("%nLa respuesta es: %d%n%n", ResultadoSum);
+        System.out.printf("%nLa respuesta es: %d%n%n", ResultadoRes);
+        System.out.printf("%nLa respuesta es: %d%n%n", ResultadoMult);
     }
     
 }
